@@ -1,0 +1,22 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #ffffff;
+  text-align: center;
+  padding: 20px;
+}
+
+.container {
+  background: rgb(29, 173, 230);
+  padding: 20px;
+  border-radius: 12px;
+  display: inline-block;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  
+}
+
+#resultado {
+  margin-top: 20px;
+  font-size: 18px;
+  text-align: center;
+ 
+}
